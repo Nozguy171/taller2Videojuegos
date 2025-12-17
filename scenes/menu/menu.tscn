@@ -1,0 +1,88 @@
+[gd_scene load_steps=7 format=3 uid="uid://c8ox847mdcnh4"]
+
+[ext_resource type="Script" uid="uid://vef4ny223eyn" path="res://scenes/menu/menu.gd" id="1_r8yej"]
+[ext_resource type="Texture2D" uid="uid://ck6m4tdo0sejc" path="res://assets/backgrounds/space.jpg" id="1_y1o0p"]
+[ext_resource type="LabelSettings" uid="uid://dslmlp06wx8p7" path="res://fonts/fuentePro.tres" id="2_r8yej"]
+[ext_resource type="LabelSettings" uid="uid://cnec22imkuh7w" path="res://fonts/fuenteProDos.tres" id="3_3y2rt"]
+[ext_resource type="Texture2D" uid="uid://cuu3vrkoml8o0" path="res://assets/buttons/neon_button.png" id="4_t0a87"]
+[ext_resource type="Texture2D" uid="uid://3kosfysfm8ur" path="res://assets/buttons/neon_button_hover.PNG" id="5_qo0fc"]
+
+[node name="Menu" type="MarginContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_r8yej")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 2
+texture = ExtResource("1_y1o0p")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Tacos de asada"
+label_settings = ExtResource("2_r8yej")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "AYUDA"
+label_settings = ExtResource("3_3y2rt")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Start" type="TextureButton" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("4_t0a87")
+texture_hover = ExtResource("5_qo0fc")
+
+[node name="Label" type="Label" parent="VBoxContainer/Start"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -107.5
+offset_top = -21.5
+offset_right = 107.5
+offset_bottom = 21.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "EMPezar"
+label_settings = ExtResource("2_r8yej")
+
+[node name="Finish" type="TextureButton" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("4_t0a87")
+texture_hover = ExtResource("5_qo0fc")
+
+[node name="Label" type="Label" parent="VBoxContainer/Finish"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -100.5
+offset_top = -21.5
+offset_right = 100.5
+offset_bottom = 21.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "JAJA SALIR"
+label_settings = ExtResource("2_r8yej")
+
+[connection signal="pressed" from="VBoxContainer/Start" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="VBoxContainer/Finish" to="." method="_on_finish_pressed"]

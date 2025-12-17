@@ -1,0 +1,13 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://dslmlp06wx8p7"]
+
+[ext_resource type="FontFile" uid="uid://djdd5nmh2d2l6" path="res://assets/textFonts/Clash_Regular.otf" id="1_r43ys"]
+
+[resource]
+font = ExtResource("1_r43ys")
+font_size = 42
+font_color = Color(0.43117002, 0.97995573, 0.09747457, 1)
+outline_size = 20
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 20
+shadow_color = Color(0.79607844, 0, 0.7882353, 1)
+shadow_offset = Vector2(4, 4)

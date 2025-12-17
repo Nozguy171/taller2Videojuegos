@@ -1,0 +1,13 @@
+[gd_resource type="LabelSettings" load_steps=2 format=3 uid="uid://cnec22imkuh7w"]
+
+[ext_resource type="FontFile" uid="uid://djdd5nmh2d2l6" path="res://assets/textFonts/Clash_Regular.otf" id="1_hueju"]
+
+[resource]
+font = ExtResource("1_hueju")
+font_size = 200
+font_color = Color(0.93343323, 0.0006179988, 0.9178644, 1)
+outline_size = 20
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 40
+shadow_color = Color(0.26312584, 0.72162086, 0.3262214, 1)
+shadow_offset = Vector2(4, 6)

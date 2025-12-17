@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://crrtlth0wok0h"]
+
+[ext_resource type="Texture2D" uid="uid://brxjax6n8nh0u" path="res://assets/objects/Captura_de_pantalla_2025-12-16_a_la_s__4.24.39_p.m.-removebg-preview.png" id="1_7l2j8"]
+[ext_resource type="Script" uid="uid://c6nrudxoxs3ge" path="res://scenes/falling_object/fruit/Fruit.gd" id="1_stnnc"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_stnnc"]
+
+[node name="Fruit1" type="Area2D"]
+script = ExtResource("1_stnnc")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_7l2j8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_stnnc")

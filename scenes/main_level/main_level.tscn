@@ -1,0 +1,45 @@
+[gd_scene load_steps=8 format=3 uid="uid://dmnukwlmo7gp2"]
+
+[ext_resource type="PackedScene" uid="uid://fmm8khn2rpi5" path="res://scenes/player/player.tscn" id="1_8e00y"]
+[ext_resource type="Texture2D" uid="uid://ck6m4tdo0sejc" path="res://assets/backgrounds/space.jpg" id="1_rqn6l"]
+[ext_resource type="PackedScene" uid="uid://bo7xsuu3htbiv" path="res://scenes/hud/hud.tscn" id="4_6gy0k"]
+[ext_resource type="PackedScene" uid="uid://dtdwxu33mdh5p" path="res://scenes/game_over/game_over.tscn" id="5_812nd"]
+[ext_resource type="Script" uid="uid://dwx7g32ecohc8" path="res://scenes/main_level/node_2d.gd" id="6_viwm5"]
+[ext_resource type="Script" uid="uid://siootf5nuy8l" path="res://scenes/main_level/area_2d.gd" id="7_llx8d"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_skokk"]
+size = Vector2(1513.5, 252)
+
+[node name="main_level" type="Node2D"]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_right = 1479.0
+offset_bottom = 980.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture = ExtResource("1_rqn6l")
+stretch_mode = 6
+
+[node name="Player" parent="." instance=ExtResource("1_8e00y")]
+position = Vector2(544, 443)
+movement_speed = 12000.0
+
+[node name="Hud" parent="." instance=ExtResource("4_6gy0k")]
+
+[node name="GameOver" parent="." instance=ExtResource("5_812nd")]
+
+[node name="Node2D" type="Node2D" parent="."]
+script = ExtResource("6_viwm5")
+
+[node name="Timer" type="Timer" parent="Node2D"]
+wait_time = 0.5
+autostart = true
+
+[node name="Area2D" type="Area2D" parent="."]
+script = ExtResource("7_llx8d")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(747, 992)
+shape = SubResource("RectangleShape2D_skokk")
+
+[connection signal="area_entered" from="Area2D" to="Area2D" method="_on_area_entered"]
