@@ -1,7 +1,7 @@
 [gd_scene load_steps=8 format=3 uid="uid://dmnukwlmo7gp2"]
 
 [ext_resource type="PackedScene" uid="uid://fmm8khn2rpi5" path="res://scenes/player/player.tscn" id="1_8e00y"]
-[ext_resource type="Texture2D" uid="uid://ck6m4tdo0sejc" path="res://assets/backgrounds/space.jpg" id="1_rqn6l"]
+[ext_resource type="Texture2D" uid="uid://c20n1f2cf2qyq" path="res://assets/backgrounds/Captura de pantalla 2025-12-16 a la(s) 3.08.39 p.m..png" id="1_viwm5"]
 [ext_resource type="PackedScene" uid="uid://bo7xsuu3htbiv" path="res://scenes/hud/hud.tscn" id="4_6gy0k"]
 [ext_resource type="PackedScene" uid="uid://dtdwxu33mdh5p" path="res://scenes/game_over/game_over.tscn" id="5_812nd"]
 [ext_resource type="Script" uid="uid://dwx7g32ecohc8" path="res://scenes/main_level/node_2d.gd" id="6_viwm5"]
@@ -17,8 +17,8 @@ offset_right = 1479.0
 offset_bottom = 980.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-texture = ExtResource("1_rqn6l")
-stretch_mode = 6
+texture = ExtResource("1_viwm5")
+stretch_mode = 1
 
 [node name="Player" parent="." instance=ExtResource("1_8e00y")]
 position = Vector2(544, 443)

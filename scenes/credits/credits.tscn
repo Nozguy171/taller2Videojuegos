@@ -1,0 +1,46 @@
+[gd_scene load_steps=6 format=3 uid="uid://d1mq1vqy1sb2x"]
+
+[ext_resource type="Script" uid="uid://bx1wkcx2a21dh" path="res://scenes/credits/credits.gd" id="1_8n0nl"]
+[ext_resource type="Texture2D" uid="uid://4xaigvlg0ite" path="res://assets/backgrounds/Wood.png" id="1_dr3ri"]
+[ext_resource type="FontFile" uid="uid://djdd5nmh2d2l6" path="res://assets/textFonts/Clash_Regular.otf" id="3_8ggla"]
+[ext_resource type="LabelSettings" uid="uid://dslmlp06wx8p7" path="res://fonts/fuentePro.tres" id="4_huu5m"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_icb2l"]
+font = ExtResource("3_8ggla")
+font_size = 120
+font_color = Color(0.43797585, 0.4172334, 0.92257774, 1)
+outline_size = 20
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 40
+shadow_color = Color(0.26312584, 0.72162086, 0.3262214, 1)
+shadow_offset = Vector2(4, 6)
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_8n0nl")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+offset_right = 40.0
+offset_bottom = 40.0
+texture = ExtResource("1_dr3ri")
+stretch_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_right = 613.0
+offset_bottom = 336.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Créditos
+"
+label_settings = SubResource("LabelSettings_icb2l")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+text = "Bryan Juárez Limón
+Hugo Enrique Garcia Ruiz"
+label_settings = ExtResource("4_huu5m")
+horizontal_alignment = 2

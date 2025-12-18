@@ -4,8 +4,8 @@
 
 [resource]
 font = ExtResource("1_hueju")
-font_size = 200
-font_color = Color(0.93343323, 0.0006179988, 0.9178644, 1)
+font_size = 100
+font_color = Color(0.93333334, 0, 0.15294118, 1)
 outline_size = 20
 outline_color = Color(0, 0, 0, 1)
 shadow_size = 40

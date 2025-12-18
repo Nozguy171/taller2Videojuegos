@@ -3,6 +3,7 @@
 [ext_resource type="FontFile" uid="uid://djdd5nmh2d2l6" path="res://assets/textFonts/Clash_Regular.otf" id="1_r43ys"]
 
 [resource]
+line_spacing = 2.0
 font = ExtResource("1_r43ys")
 font_size = 42
 font_color = Color(0.43117002, 0.97995573, 0.09747457, 1)
